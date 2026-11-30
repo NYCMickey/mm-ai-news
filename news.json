@@ -1,6 +1,24 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "title": "Tencent releases Hy3D 3.6, a 3D asset model with high-poly geometry and PBR textures",
+      "source": "Tencent",
+      "url": "https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "David Fincher says AI was used to re-sync actors' lip movements in Cliff Booth",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/david-fincher-explains-ai-use-cliff-booth-1236958022/",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Ant Group open-sources Ming-Image-0.2-Design, a 6B image model for design work",
+      "source": "inclusionAI",
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "date": "2026-11-27"
+    },
     {
       "title": "MiniMax launches the H3 Family of video and image models for commercial production",
       "source": "MiniMax",
@@ -11,18 +29,6 @@
       "title": "Luma launches Brand Kit and Character Library for consistent images and video",
       "source": "Luma",
       "url": "https://lumalabs.ai/news/brand-kit-character-library",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Sber releases Kandinsky 6.5 video and image models, with 10-second 2K clips",
-      "source": "RIA Novosti",
-      "url": "https://ria.ru/20261126/sber-2134158900.html",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Creators find AI-reskinned copies of their videos that replace the original performer",
-      "source": "PetaPixel",
-      "url": "https://petapixel.com/2026/11/25/ai-generated-characters-are-stealing-content-creators-viral-videos/",
       "date": "2026-11-26"
     }
   ]

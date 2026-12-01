@@ -1,29 +1,35 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-01",
   "items": [
     {
-      "title": "MiniMax launches the H3 Family of video and image models for commercial production",
-      "source": "MiniMax",
-      "url": "https://www.minimax.io/blog/minimax-h3-family",
-      "date": "2026-11-26"
+      "title": "ByteDance's CapCut video editing plug-in goes live in ChatGPT",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video",
+      "date": "2026-12-01"
     },
     {
-      "title": "Luma launches Brand Kit and Character Library for consistent images and video",
-      "source": "Luma",
-      "url": "https://lumalabs.ai/news/brand-kit-character-library",
-      "date": "2026-11-26"
+      "title": "Anthropic delays pretraining of its next frontier model to January for safety work",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "date": "2026-12-01"
     },
     {
-      "title": "Sber releases Kandinsky 6.5 video and image models, with 10-second 2K clips",
-      "source": "RIA Novosti",
-      "url": "https://ria.ru/20261126/sber-2134158900.html",
-      "date": "2026-11-26"
+      "title": "NVIDIA releases open weights for Nemotron-Labs-Image, a 30B text-to-image model",
+      "source": "NVIDIA",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "date": "2026-12-01"
     },
     {
-      "title": "Creators find AI-reskinned copies of their videos that replace the original performer",
-      "source": "PetaPixel",
-      "url": "https://petapixel.com/2026/11/25/ai-generated-characters-are-stealing-content-creators-viral-videos/",
-      "date": "2026-11-26"
+      "title": "Tencent releases Hy3D 3.6, a 3D asset model with high-poly geometry and PBR textures",
+      "source": "Tencent",
+      "url": "https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "David Fincher says AI was used to re-sync actors' lip movements in Cliff Booth",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/news/david-fincher-explains-ai-use-cliff-booth-1236958022/",
+      "date": "2026-11-27"
     }
   ]
 }
